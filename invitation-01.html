@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>婚礼邀请</title>
+<meta property="og:title" content="婚礼邀请">
+<meta property="og:description" content="这份小小的邀请，送给特别的你。">
+<meta property="og:image" content="https://multiplusm.github.io/wx-invite-share-test/cover.jpg">
+<link rel="icon" href="icon.png">
+<style>body{margin:15vh auto;max-width:30em;padding:1em;text-align:center;background:#fff9ef;color:#91343a;font:17px/1.8 system-ui}img{width:85px;border-radius:50%}h1{font-size:22px}a{color:inherit}</style></head>
+<body><img src="cover.jpg" alt="双心"><h1>婚礼邀请</h1><p id="note">正在打开请柬…</p><a id="go">继续前往</a>
+<script>
+const fragment=location.hash
+if(/^#[0-9a-f]{64}$/i.test(fragment)){
+ const target="https://gicp.fun/s/7sfjh0/invitation-01.html"+fragment
+ document.querySelector('#go').href=target
+ setTimeout(()=>location.replace(target),1200)
+}else{
+ document.querySelector('#note').textContent='请从收到的完整邀请卡片打开。'
+ document.querySelector('#go').hidden=true
+}
+</script></body></html>
