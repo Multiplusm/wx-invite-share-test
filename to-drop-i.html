@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>I · GitHub → 花生壳</title>
+<meta property="og:title" content="I · GitHub → 花生壳">
+<meta property="og:description" content="跳转测试入口 · I · GitHub → 花生壳">
+<meta property="og:image" content="https://multiplusm.github.io/wx-invite-share-test/cover.jpg">
+<link rel="icon" href="icon.png">
+<style>body{margin:15vh auto;max-width:30em;padding:1em;text-align:center;background:#fff9ef;color:#91343a;font:17px/1.8 system-ui}img{width:85px;border-radius:50%}h1{font-size:22px}a{color:inherit}</style></head>
+<body><img src="cover.jpg" alt="双心"><h1>I · GitHub → 花生壳</h1><p id="note">正在前往 I 组加密帆船测试页</p><a id="go">继续前往</a>
+<script>
+const fragment=location.hash
+if(/^#[0-9a-f]{64}$/i.test(fragment)){
+ const target="https://gicp.fun/s/7sfjh0/card-i.html"+fragment
+ document.querySelector('#go').href=target
+ setTimeout(()=>location.replace(target),1200)
+}else{
+ document.querySelector('#note').textContent='没有收到完整的测试密钥，请复制含 # 的完整链接。'
+ document.querySelector('#go').hidden=true
+}
+</script></body></html>
